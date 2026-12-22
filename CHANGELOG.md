@@ -3,6 +3,18 @@
 * NEW: A new feature. Relevant to users and developers.
 * SYS: A system-level change.  Usually only relevant to developers.
 
+# v0.7.0-stolmine.9.7.1
+* SYS: Removed the Doom screensaver, for licensing reasons. It embedded
+  doomgeneric, which is GPL-2.0, in otherwise MIT-licensed firmware.
+  Releases 9.0.0 through 9.7.0 contain it; their release pages now say
+  so and point to the corresponding source.
+* SYS: If Doom was your selected screensaver, the setting falls back to
+  the default (bubbles) when it loads. `ER-301/doom/` on the front card
+  is no longer used and can be deleted.
+* SYS: No other functional changes since 9.7.0 beyond the crash dialog,
+  which now points to `Admin > Crash Reports` rather than to the
+  upstream author's email address.
+
 # v0.7.0-stolmine.9.7.0
 * NEW: Control promotion. Hold a control inside a nested unit and pick
   `promote` from the fan-out menu to lift it onto any unit that
