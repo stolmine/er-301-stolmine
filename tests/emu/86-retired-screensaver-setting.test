@@ -1,0 +1,21 @@
+# [stol:ui-screensavers] A saved screensaver choice that no longer exists falls
+# back to the default on load.
+#
+# The Doom screensaver was removed, but settings.lua on a user's rear card can
+# still name it. The C side maps unknown names to Blank, so without the fallback
+# the user gets a blank screen under a label for an option that is gone.
+
+frames 20
+
+# A choice that still exists must survive the reload untouched.
+lua (function() require('Persist').writeTable(app.roots.rear .. '/settings.lua', {screenSaverGraphics='maze'}) require('Settings').load() return 'ok' end)()
+frames 5
+!assert require('Settings').get('screenSaverGraphics') == 'maze'
+
+# A retired one becomes the default.
+lua (function() require('Persist').writeTable(app.roots.rear .. '/settings.lua', {screenSaverGraphics='doom'}) require('Settings').load() return 'ok' end)()
+frames 5
+!assert require('Persist').readTable(app.roots.rear .. '/settings.lua').screenSaverGraphics == 'doom'
+!assert require('Settings').get('screenSaverGraphics') == 'bubbles'
+
+quit

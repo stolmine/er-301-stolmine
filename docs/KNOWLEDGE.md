@@ -91,22 +91,9 @@ For reference, what it prints:
 ## Screensavers
 
 ### Current set
-- snow, rain, forest, maze, perlin noise, voronoi, doom
+- snow, rain, forest, maze, perlin noise, voronoi
 - Pipes removed (boring, didn't cover screen edges)
 - Maze has marching ants border animation
-
-### Doom screensaver
-- Vendors doomgeneric (GPL-2.0) in `libs/doomgeneric/`
-- ZCajun-derived bot AI in `libs/doomgeneric/b_bot.c` (BSD-3)
-- Bot writes directly to ticcmd_t via G_BuildTiccmd — no key event simulation
-- 320x200 rendered to 102x64 viewport at correct aspect ratio with animated letterbox borders
-- `G_DeferedInitNew()` on death to auto-restart (single-player death doesn't respawn via BT_USE)
-- Null-patch guards in st_lib.c and v_video.c for shareware compatibility
-- `DG_ScreenBuffer` memset before each tick to prevent frame ghosting
-- Max 2 ticks per draw() call to prevent wipe transition spin-lock
-- WAD path: `front/ER-301/doom/DOOM1.WAD`
-- Not in screensaver cycle list (manual selection only)
-- `mkdir` stubbed for bare-metal am335x build
 
 ### Encoder polling
 - Encoder still captured during screensavers on HW despite LUT opt; likely UIThread polling issue

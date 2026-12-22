@@ -5,7 +5,7 @@ ER-301-STOLMINE TODO (generated — DO NOT EDIT)
 ledger, not this file. Status/verification are gate-enforced (`scripts/dev
 check`): a `done` item must have a real test or its named artifact.*
 
-**117 items** — 81 done, 34 todo, 2 archived. *Rendered 2026-11-01.*
+**117 items** — 80 done, 34 todo, 3 archived. *Rendered 2026-12-22.*
 
 ## Sequencer
 
@@ -57,10 +57,10 @@ check`): a `done` item must have a real test or its named artifact.*
 | ✓ | `ui-quicksave-overwrite-confirm` | Quicksave overwrite confirmation + 48 quicksave slots | manual *(attested)* · 2026-07-09 |
 | ✓ | `ui-readout-name-table` | Readout/Fader mapped display text via addName()/clearNames() | manual *(attested)* · 2026-07-09 |
 | ✓ | `ui-readout-threshold-labels` | Readout/Fader threshold labels map float ranges to descriptive text | manual *(attested)* · 2026-07-09 |
-| ✓ | `ui-screensaver-doom` | Doom screensaver: doomgeneric with autoplay bot, letterboxed to 102x64 | screenshot: select the Doom screensaver manually (not in the cycle list); confirm the bot plays, renders 320x200 letterboxed into a 102x64 viewport, and auto-restarts on death *(attested)* · 2026-07-09 |
 | ✓ | `ui-screensavers` | Screensaver suite: snow, rain, forest, maze, perlin, voronoi + cycle mode | screenshot: let the device idle past the screensaver timeout; capture each of snow/rain/forest/maze/perlin/voronoi and confirm cycle mode rotates between them *(attested)* · 2026-07-09 |
 | ✓ | `ui-settings-picker-scene-categories` | Settings menu splits Unit Picker + Scenes into their own categories | screenshot: open Admin > Settings > Interface; confirm a 'Unit Picker' category (pickerStyle, showFavorites, pickerSectionDividers, pickerDefaultSort, pickerPinFavorites, pickerPinRecents) and a 'Scenes' category (sceneMode), distinct from the catch-all 'Units' and from 'Sequencer' / 'QuickSaves' *(attested)* · 2026-07-09 |
 | ✓ | `ui-slot-machine-text` | Slot-machine text input: 6 columns under M1-M6, hold-to-focus + encoder scroll | manual *(attested)* · 2026-07-09 |
+| ⊘ | `ui-screensaver-doom` | Doom screensaver: doomgeneric with autoplay bot, letterboxed to 102x64 | screenshot: select the Doom screensaver manually (not in the cycle list); confirm the bot plays, renders 320x200 letterboxed into a 102x64 viewport, and auto-restarts on death *(attested)* · 2026-12-22 |
 
 ## DSP units
 

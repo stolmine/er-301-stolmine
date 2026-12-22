@@ -10,7 +10,6 @@
 #include <od/graphics/screensavers/Rain.h>
 #include <od/graphics/screensavers/Perlin.h>
 #include <od/graphics/screensavers/Voronoi.h>
-#include <od/graphics/screensavers/Doom.h>
 #include <od/extras/Profiler.h>
 #include <od/ui/ChannelLEDs.h>
 #include <od/AudioThread.h>
@@ -157,10 +156,6 @@ namespace od
     else if (tmp == "voronoi")
     {
       local->screenSaver = new Voronoi();
-    }
-    else if (tmp == "doom")
-    {
-      local->screenSaver = new Doom();
     }
     else
     {

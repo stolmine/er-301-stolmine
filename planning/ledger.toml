@@ -156,12 +156,13 @@ attested = "2026-03-28 onward (commit b805029 'Add snow, rain, and forest screen
 [[item]]
 id = "ui-screensaver-doom"
 title = "Doom screensaver: doomgeneric with autoplay bot, letterboxed to 102x64"
-status = "done"
+status = "archived"
 created = "2026-07-09T20:28:42-05:00"
-modified = "2026-07-09T20:28:42-05:00"
+modified = "2026-12-22T11:20:47-06:00"
 area = "ui"
 verify = { kind = "screenshot", ref = "select the Doom screensaver manually (not in the cycle list); confirm the bot plays, renders 320x200 letterboxed into a 102x64 viewport, and auto-restarts on death" }
 attested = "2026-04-07/08 (commit a1b6fdb 'Add Doom screensaver with autoplay bot' + 685f99e ZCajun bot port + d022c69 'Fix Doom death-screen freeze and remove from screensaver cycle'): vendored doomgeneric (GPL-2.0) with a ZCajun-derived bot writing directly to ticcmd_t, 320x200 rendered to a 102x64 letterboxed viewport, auto-restart on death, manual-selection-only. WAD at front/ER-301/doom/DOOM1.WAD. Full notes in docs/KNOWLEDGE.md 'Doom screensaver'."
+note = "ARCHIVED 2026-12-22: feature REMOVED. The vendored engine is GPL-2.0 and was statically linked into the MIT-licensed firmware; removed libs/doomgeneric, the Doom screensaver class, its build wiring and the settings choice. A saved doom selection falls back to the default screensaver on load. Do not reopen: no GPL code in the kernel. Shipped in releases 9.0.0 through 9.7.0."
 links = { depends_on = ["ui-screensavers"] }
 
 [[item]]

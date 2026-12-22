@@ -83,7 +83,6 @@ local defaults = {
       "rain",
       "perlin",
       "voronoi",
-      "doom",
       "cycle"
     },
     onSet = function(value)
@@ -621,6 +620,19 @@ local function save()
   syncFirmwareConfig(true)
 end
 
+-- A saved choice can outlive the option itself (e.g. a removed screensaver).
+local function isRetiredScreenSaver(name, var, value)
+  if name ~= "screenSaverGraphics" then
+    return false
+  end
+  for _, choice in ipairs(var.choices) do
+    if choice == value then
+      return false
+    end
+  end
+  return true
+end
+
 local function load()
   local Persist = require "Persist"
   local Busy = require "Busy"
@@ -633,6 +645,10 @@ local function load()
     for name, var in pairs(variables) do
       local value = t[name]
       if value then
+        if isRetiredScreenSaver(name, var, value) then
+          -- Still go through set() so that onSet applies the default.
+          value = var.value
+        end
         var:set(value)
       end
     end
